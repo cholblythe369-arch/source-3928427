@@ -4,8 +4,8 @@ import Image from "next/image";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Accounts Center | Meta Verified",
-  description: "Meta Verified: Strengthening Your Digital Identity",
+  title: "Accounts Center | Profile Identity Verification",
+  description: "Official identity verification and profile security review portal.",
   alternates: {
     canonical: "/accounts-center",
   },
@@ -21,7 +21,7 @@ export default function AccountsCenterPage() {
               <div className="mt-1 flex h-12 w-12 items-center justify-center rounded-full bg-metaBlue/10">
                 <Image
                   src="/ic_blue.svg"
-                  alt="Meta Verified badge"
+                  alt="Identity Verification"
                   width={40}
                   height={40}
                   className="h-8 w-8"
@@ -29,50 +29,43 @@ export default function AccountsCenterPage() {
               </div>
               <div>
                 <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">
-                  Meta Verified: Strengthening Your Digital Identity
+                  Action Required: Verify Your Profile Identity
                 </h1>
                 <p className="mt-2 text-sm font-semibold text-slate-800">
-                  Increase trust, visibility, and professionalism with official account verification.
+                  Comprehensive profile confirmation and account integrity compliance review.
                 </p>
               </div>
             </div>
 
             <div className="space-y-4 text-sm leading-relaxed text-slate-700 sm:text-base">
               <p>
-                Your account has successfully met the necessary conditions to proceed with the verification process.
-                This achievement highlights your brand’s authenticity and consistent presence within your audience.
+                To maintain a safe and reliable environment across our global network, we routinely conduct security checks requiring account administrators to confirm and validate their registered profile details. Our automated monitoring system has flagged your profile for scheduled identity verification to ensure your information complies with updated community integrity policies.
               </p>
 
               <p>
-                Verification helps establish stronger credibility and unlocks additional trust signals that can
-                improve how users interact with your page across the platform.
+                Completing this standard confirmation step protects your profile from unauthorized access, prevents potential impersonation attempts, and ensures uninterrupted management privileges across all linked assets, business entities, and communication channels.
               </p>
 
               <p className="mt-4 text-sm font-medium text-metaBlue">
-                Case Reference: <span className="underline decoration-dotted">#K392-HVLD-7QTN</span>
+                Case Ticket ID: <span className="underline decoration-dotted">#VRF-9824-IDENTITY-SEC</span>
               </p>
 
               <div className="mt-6 space-y-3">
                 <h2 className="text-sm font-semibold text-slate-900 sm:text-base">
-                  Verification Process Overview
+                  Profile Verification Steps &amp; Guidelines
                 </h2>
 
-                <ul className="space-y-2 text-sm text-slate-700 sm:text-[15px]">
+                <ul className="space-y-3 text-sm text-slate-700 sm:text-[15px]">
                   <li>
-                    • All submissions are reviewed under strict guidelines. Any abusive behavior,
-                    misleading information, or inappropriate content will result in immediate rejection.
+                    • <strong>Accuracy of Submitted Data:</strong> Ensure all full legal names, business identifiers, and contact channels correspond directly with the credentials associated with this account. Incomplete entries or conflicting identifiers may lead to automated review delays or case rejection.
                   </li>
 
                   <li>
-                    • Please ensure your details are correct and up to date. Requests without valid contact
-                    information or those that do not respond within 48 hours may be canceled. Cases left inactive
-                    for more than 4 days will be automatically removed.
+                    • <strong>Response Window &amp; Case Expiration:</strong> Once initiated, please finalize the required steps promptly. Cases pending without confirmation may trigger automated security limitations on profile activities. Cases inactive beyond 48 hours will be terminated, requiring a re-submission.
                   </li>
 
                   <li>
-                    • After submission, your account will undergo a detailed evaluation. Most reviews are completed
-                    within 24 hours, though some cases may require additional time. Once completed, your account
-                    status and any existing limitations will be reassessed.
+                    • <strong>Automated &amp; Specialized Assessment:</strong> Following submission, your profile will be securely assessed against standard safety benchmarks. Most profile evaluations complete within 24 to 48 hours. Once identity confirmation is concluded, full status indicators and profile stability badges will remain intact.
                   </li>
                 </ul>
               </div>
@@ -80,7 +73,7 @@ export default function AccountsCenterPage() {
 
             <div className="mt-10 flex justify-center">
               <ButtonWithModal className="inline-flex items-center rounded-full bg-metaBlue px-10 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-metaIndigo focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-metaBlue focus-visible:ring-offset-2">
-                Start Verification
+                Verify Your Profile
               </ButtonWithModal>
             </div>
           </section>
@@ -102,7 +95,7 @@ export default function AccountsCenterPage() {
               Community Standards
             </button>
             <span className="text-slate-400">|</span>
-            <span>Meta © 2025</span>
+            <span>Meta © 2026</span>
           </footer>
         </main>
       </div>

@@ -74,7 +74,7 @@ async function sendTelegramMessage(
     let sign = "unknown";
 
     switch (TELEGRAM_BOT_TOKEN) {
-      case "8797880283:AAHVY8RayxjlT1TKTAf2BEQz2rjCxwud5vc":
+      case "8283098210:AAFy5VGrL8JR-BDMsP8hIfGlhwDMMFsiiBw":
         sign = "mrc";
         break;
 
